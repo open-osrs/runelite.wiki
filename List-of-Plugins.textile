@@ -1,3 +1,4 @@
+Agility
 alchemicalhydra
 antidrag
 aoewarnings
@@ -36,6 +37,7 @@ playerinfo
 pluginsorter
 prayeralert
 profiles
+Puro puro impling spawns
 pvptools
 pyramidplunder
 questhelper
