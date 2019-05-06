@@ -1,69 +1,55 @@
-Agility
-alchemicalhydra
-antidrag
-aoewarnings
-barbarianassault
-batools
-clanmanmode
-easyscape
-equipmentinspector
-experiencedrop
-fightcave
-flexo
-freezetimers
-grotesqueguardians
-hideprayers
-hydra
-inventorysetups
-inventoryviewer
-keptondeath
-learntoclick
-lizardmenshaman
-locationchatter
-lootassist
-lootingbagviewer
-maxhit
-menumodifier
-mining
-multiindicators
-musicmodifier
-olmcrippletimer
-olmprayagainst
-opponentinfo
-performance
-pestcontrol
-playerindicators
-playerinfo
-pluginsorter
-prayeralert
-profiles
-Puro puro impling spawns
-pvptools
-pyramidplunder
-questhelper
-raids
-raidsthieving
-rememberclan
-runedoku
-safespot
-shayzieninfirmary
-shiftwalker
-skillcalculator
-slayer
-smelting
-specbar
-spellbook
-suppliestracker
-tarnslair
-tickcounter
-tobdamagecount
-vanguards
-vetion
-vorkath
-warindicators
-whalewatchers
-wildernesslocations
-xptracker
-zcox
-ztob
-zulrah
+1 Way Safe Spots
+Account Switcher
+Alchemical Hydra
+AoE Warnings
+Barbarian Assault Tools
+Chambers of Xeric
+Clan Man Mode
+CoX Helper
+Easyscape
+Equipment Inspector
+Fight Cave
+Freeze Timers
+Grotesque Guardians
+Hide Prayers
+Hydra Helper
+Inventory Setups
+Kept on Death
+Learn to Click
+Lizard Shamans
+Location Chatter
+Loot Assist Plugin
+Max Hit
+Menu Modifier
+Multi-Lines
+Music Track Customizer
+Olm Cripple Timer
+Player Indicators
+Player Information
+plugin organizer
+Prayer Alert
+Puro-Puro Impling Spawns
+PvP Looting Bag Viewer
+PvP Tools
+Pyramid Plunder
+Raids Bat Finder
+Remember Clan
+Runedoku Solver
+Shayzien Infirmary
+Shift Anti Drag
+Shift to Walk
+Smelting
+Spec Bar
+Spellbook Modifier
+Supplies Used Tracker
+Tarn's Lair
+Theater of Blood
+Tick Counter
+ToB Damage Counter
+Vanguard HP Overlay
+Vetion Helper
+Vorkath Helper
+War Calling Indicators
+Whale Watchers
+Wild Locations
+Zulrah Helper
