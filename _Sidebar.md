@@ -1,4 +1,4 @@
 # Table of Contents
 * **User Guide**
-  * [[List Of Plugins]]
+  * [[List of Plugins]]
   * **Plugin Configuration**
