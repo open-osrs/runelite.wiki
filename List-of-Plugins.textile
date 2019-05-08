@@ -1,15 +1,15 @@
 * 1 Way Safe Spots
-	This plugin will introduce 1 way safespots to your PVP and PVM fights. this will highlight floor tiles with where you can stand do you can attack your opponent without them attacking you back.
+	_This plugin will introduce 1 way safespots to your PVP and PVM fights. this will highlight floor tiles with where you can stand do you can attack your opponent without them attacking you back._
 * Account Switcher
-	This will allow you to switch between accounts at the hit of a button.
+	_This will allow you to switch between accounts at the hit of a button._
 * Alchemical Hydra
-	This will show you what to pray against the Alchemical Hydra.
+	_This will show you what to pray against the Alchemical Hydra._
 * Anti-Drag
-	customisable antidrag which doesnt require you to hold down shift.
+	_customisable antidrag which doesnt require you to hold down shift._
 * AoE Warnings
-	This will show you the projectiles of certain enemy attacks, such as Crazy Archaeologist, Cerb, Tekton, Galvek, Vetion.
+	_This will show you the projectiles of certain enemy attacks, such as Crazy Archaeologist, Cerb, Tekton, Galvek, Vetion._
 * Barbarian Assault Tools
-	Shows the current cycle tick of runners, removes incorrect calls, swap climb-down with quickstart, overlay to show healer codes, anti-drag and much more.
+	_Shows the current cycle tick of runners, removes incorrect calls, swap climb-down with quickstart, overlay to show healer codes, anti-drag and much more._
 * Chambers of Xeric
 * Clan Man Mode
 * CoX Helper
