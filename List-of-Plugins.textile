@@ -1,55 +1,62 @@
-1 Way Safe Spots
-Account Switcher
-Alchemical Hydra
-AoE Warnings
-Barbarian Assault Tools
-Chambers of Xeric
-Clan Man Mode
-CoX Helper
-Easyscape
-Equipment Inspector
-Fight Cave
-Freeze Timers
-Grotesque Guardians
-Hide Prayers
-Hydra Helper
-Inventory Setups
-Kept on Death
-Learn to Click
-Lizard Shamans
-Location Chatter
-Loot Assist Plugin
-Max Hit
-Menu Modifier
-Multi-Lines
-Music Track Customizer
-Olm Cripple Timer
-Player Indicators
-Player Information
-plugin organizer
-Prayer Alert
-Puro-Puro Impling Spawns
-PvP Looting Bag Viewer
-PvP Tools
-Pyramid Plunder
-Raids Bat Finder
-Remember Clan
-Runedoku Solver
-Shayzien Infirmary
-Shift Anti Drag
-Shift to Walk
-Smelting
-Spec Bar
-Spellbook Modifier
-Supplies Used Tracker
-Tarn's Lair
-Theater of Blood
-Tick Counter
-ToB Damage Counter
-Vanguard HP Overlay
-Vetion Helper
-Vorkath Helper
-War Calling Indicators
-Whale Watchers
-Wild Locations
-Zulrah Helper
+* 1 Way Safe Spots
+	This plugin will introduce 1 way safespots to your PVP and PVM fights. this will highlight floor tiles with where you can stand do you can attack your opponent without them attacking you back.
+* Account Switcher
+	This will allow you to switch between accounts at the hit of a button.
+* Alchemical Hydra
+	This will show you what to pray against the Alchemical Hydra.
+* Anti-Drag
+	customisable antidrag which doesnt require you to hold down shift.
+* AoE Warnings
+	This will show you the projectiles of certain enemy attacks, such as Crazy Archaeologist, Cerb, Tekton, Galvek, Vetion.
+* Barbarian Assault Tools
+	Shows the current cycle tick of runners, removes incorrect calls, swap climb-down with quickstart, overlay to show healer codes, anti-drag and much more.
+* Chambers of Xeric
+* Clan Man Mode
+* CoX Helper
+* Easyscape
+* Equipment Inspector
+* Fight Cave
+* Freeze Timers
+* Grotesque Guardians
+* Hide Prayers
+* Hydra Helper
+* Inventory Setups
+* Kept on Death
+* Learn to Click
+* Lizard Shamans
+* Location Chatter
+* Loot Assist Plugin
+* Max Hit
+* Menu Modifier
+* Multi-Lines
+* Music Track Customizer
+* Olm Cripple Timer
+* Player Indicators
+* Player Information
+* plugin organizer
+* Prayer Alert
+* Puro-Puro Impling Spawns
+* PvP Looting Bag Viewer
+* PvP Tools
+* Pyramid Plunder
+* Raids Bat Finder
+* Remember Clan
+* Runedoku Solver
+* Shayzien Infirmary
+* Shift Anti Drag
+* Shift to Walk
+* Smelting
+* Spec Bar
+* Spellbook Modifier
+* Supplies Used Tracker
+* Tarn's Lair
+* Theater of Blood
+* Tick Counter
+* ToB Damage Counter
+* Vanguard HP Overlay
+* Vetion Helper
+* Vorkath Helper
+* War Calling Indicators
+* Whale Watchers
+* Wild Locations
+* Zulrah Helper
