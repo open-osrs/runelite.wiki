@@ -4,3 +4,4 @@
   * [[Building with IntelliJ IDEA]]
   * [[Checkstyle with IntelliJ IDEA]]
 * **Plugins**
+  * [[Aoe Warnings]]
