@@ -1,6 +1,6 @@
 # Aoe Warnings Configuration
 
-Shows the final destination for AoE Attack projectiles"
+Shows the final destination for AoE Attack projectiles
 
 ## Settings
 
