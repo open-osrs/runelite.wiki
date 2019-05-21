@@ -1,5 +1,6 @@
 # Table of Contents
 * **User Guide**
+  * [[FAQ]]
   * [[List of Plugins]]
 * **Plugins**
   * [[Aoe Warnings]]
