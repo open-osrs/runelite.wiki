@@ -2,6 +2,8 @@
 * **User Guide**
   * [[FAQ]]
   * [[List of Plugins]]
+  * [[Troubleshooting problems with the client]]
+  * [[Disable Hardware Acceleration]]
 * **Plugins**
   * [[Aoe Warnings]]
 * **Developer's Guide**
