@@ -7,3 +7,4 @@
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
     * [[Checkstyle with IntelliJ IDEA]]
+    * [[Code Conventions]]
