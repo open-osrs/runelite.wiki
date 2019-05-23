@@ -6,6 +6,11 @@
   * [[Disable Hardware Acceleration]]
 * **Plugins**
   * [[Aoe Warnings]]
+  * [[Aoe Warnings]]
+  * [[Aoe Warnings]]
+  * [[Aoe Warnings]]
+  * [[Aoe Warnings]]
+  * [[Aoe Warnings]]
 * **Developer's Guide**
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
