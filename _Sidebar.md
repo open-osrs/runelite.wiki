@@ -8,7 +8,7 @@
   * [[Aoe Warnings]]
   * [[Alchemical Hydra]]
   * [[Barbarian Assault+]]
-  * [[Aoe Warnings]]
+  * [[Blackjack]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
