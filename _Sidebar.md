@@ -7,7 +7,7 @@
 * **Plugins**
   * [[Aoe Warnings]]
   * [[Alchemical Hydra]]
-  * [[Aoe Warnings]]
+  * [[Barbarian Assault+]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
