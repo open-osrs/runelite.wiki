@@ -9,7 +9,7 @@
   * [[Alchemical Hydra]]
   * [[Barbarian Assault+]]
   * [[Blackjack]]
-  * [[Aoe Warnings]]
+  * [[CoX Helper]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
