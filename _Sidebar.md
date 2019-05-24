@@ -14,7 +14,7 @@
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
   * [[Aoe Warnings]]
-  * [[Aoe Warnings]]
+  * [[Supplies tracker]]
 
 * **Developer's Guide**
   * **Setting up development environment**
