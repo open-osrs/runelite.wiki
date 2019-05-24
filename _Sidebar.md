@@ -4,6 +4,7 @@
   * [[List of Features]]
   * [[Troubleshooting problems with the client]]
   * [[Disable Hardware Acceleration]]
+  * [[Plugin Support]]
 * **Plugins**
   * [[Aoe Warnings]]
   * [[Alchemical Hydra]]
