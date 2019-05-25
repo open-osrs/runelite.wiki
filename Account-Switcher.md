@@ -1,0 +1,1 @@
+Automatically switch to the account switcher panel on the login screen
