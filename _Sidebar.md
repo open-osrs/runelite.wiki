@@ -6,6 +6,7 @@
   * [[Disable Hardware Acceleration]]
   * [[Plugin Support]]
 * **Plugins**
+  * [[Account Switcher]]
   * [[Aoe Warnings]]
   * [[Alchemical Hydra]]
   * [[Barbarian Assault+]]
