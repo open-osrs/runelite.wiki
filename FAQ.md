@@ -11,12 +11,11 @@
 See [[Troubleshooting problems with the client]]
 
 ## What is open source?
-RuneLitePlus being open source means that the code can be inspected by anybody.  
-Changes to our software, that anyone can submit, are passed through an audit and acceptance process, where we make sure that the changes don't contain any malicious or rule-breaking code. This makes sure that you won't be running such code.
+RuneLitePlus being open source means that the code can be inspected by anybody. Changes to our software, that anyone can submit, are passed through an audit and acceptance process, where we make sure that the changes don't contain any malicious or rule-breaking code. This makes sure that you won't be running such code.
 
 ## Will using RuneLitePlus get me banned?
 No.
-Jagex stance on 3rd party clients: https://clips.twitch.tv/AbnegateAbstemiousDogeDatBoi  
+Jagex stance on 3rd party clients: https://clips.twitch.tv/AbnegateAbstemiousDogeDatBoi (Mirror: https://streamable.com/b74b0)
 Jagex official statement: http://services.runescape.com/m=news/third-party-client-update?oldschool=1  
 
 ## How often is RuneLitePlus updated?
@@ -29,4 +28,4 @@ To find logs, either open screenshot directory (by right-clicking "Camera" butto
 See [[Building with IntelliJ IDEA]].
 
 ## Will there be a RunelitePlus mobile client?
-who knows :)
+Who knows.
