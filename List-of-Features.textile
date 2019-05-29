@@ -1,17 +1,17 @@
 * 1 Way Safe Spots
-          _This plugin will introduce 1 way safespots to your PVP and PVM fights. this will highlight floor tiles with where you can stand do you can attack your opponent without them attacking you back._
+    _This plugin will introduce 1 way safespots to your PVP and PVM fights. This will highlight floor tiles with where you can stand do you can attack your opponent without them attacking you back._
 
 * Account Switcher
-          _This will allow you to switch between accounts at the hit of a button._
+    _This will allow you to switch between accounts at the hit of a button._
 
 * Alchemical Hydra
-          _This will show you what to pray against the Alchemical Hydra._
+    _This will show you what to pray against the Alchemical Hydra._
 
 * Anti-Drag
-	_customisable antidrag which doesnt require you to hold down shift._
+	_Customizable antidrag which doesn't require you to hold down shift._
 
 * AoE Warnings
-	_This will show you the projectiles of certain enemy attacks, such as Crazy Archaeologist, Cerb, Tekton, Galvek, Vetion._
+	_This will show you the projectiles of certain enemy attacks, such as Crazy Archaeologist, Cerb, Tekton, Galvek, Vetion and more._
 
 * Barbarian Assault Tools
 	_Shows the current cycle tick of runners, removes incorrect calls, swap climb-down with quickstart, overlay to show healer codes, anti-drag and much more._
@@ -26,7 +26,7 @@
 	_Bunch of menu entry swaps to make your life easier, for example 1 click construction._
 
 * Equipment Inspector
-	_Inspect other players to see what theyre wearing minus rings._
+	_Inspect other players to see what they're wearing minus rings._
 
 * Fight Cave
 	_Fight cave wave helper, includes Jad helper._
@@ -38,19 +38,26 @@
 	_Overlays for Grotesque Guardians, showing you where not to stand._
 
 * Hide Prayers
-	_Hides certain prayers so you dont mislick._
+	_Hides certain prayers so you don't mislick._
 
 * Hydra Helper
 	_Helps you do hydra by showing what not to stand in, and what to pray._
 
 * Inventory Setups
+    _Save your inventory setup so you can quickly check if you're missing any items._
+
 * Kept on Death
+    _A better overview on what items are kept on death depending on your account location and status._
+
 * Learn to Click
+    _Disables common mis-clicks such as opening the world map, clicking the compass to reset north._
+
 * Lizard Shamans
 	_Timer for lizardmen shaman add spawns._
 
-* Location Chatter
 * Loot Assist Plugin
+    _Creates a tile overlay with a timer that counts down to when the loot will appear to you._
+
 * Max Hit
 	_Shows you your max hit in equipment screen._ 
 
@@ -63,45 +70,54 @@
 * Music Track Customizer
 
 * Player Indicators
-	_Advanced player indicators for pking._
+	_Advanced player indicators for PKing._
 
 * Player Information
+	_An alternative to the minimap orbs._
 
 * Plugin Organizer
 	_This is what allows us to sort plugins, and give them color._
 
 * Prayer Alert
+    _An on-screen alert when your Prayer Points is low._
 
 * Puro-Puro Impling Spawns
 
 * PvP Looting Bag Viewer
+	_Adds an overlay showing the contents of your looting bag._
 
 * PvP Tools
+	_Enables the PvP tools panel._
 
 * Pyramid Plunder
 	_Overlays for pyramid plunder._
 
 * Remember Clan
+    _Sets a default clan chat to join._
 
 * Runedoku Solver
+    _Show solutions for current Runedoku puzzle._
 
 * Shayzien Infirmary
+    _Shows the status of wounded soldiers._
 
 * Shift to Walk
 	_Removes all menu entries allowing you to click anywhere with shift and not interact._
 
 * Smelting
+    _Shows you an overview of your current Smelting session (Bars/Actions per hr)._
 
 * Spec Bar
 	_Adds a spec bar for every weapon so you can easily 1 tick swap._
 
 * Spellbook Modifier
-	_Mobile spellbook so the resizable interface doesnt look like shit.
+	_Mobile spellbook so the resizable interface doesn't look like shit._
 
 * Supplies Used Tracker
 	_Track all supplies used during session._
 
 * Tarns Lair
+    _Mark tiles and clickboxes to help traverse the maze._
 
 * Theatre of Blood
 	_Learn Theatre of Blood easily with this plugin showing you where and where not to stand._
@@ -113,15 +129,19 @@
 	_Compare yourself to your team mates by seeing who dealt the most damage during ToB._
 
 * Vetion Helper
+    _Tracks Vet'ion's special attacks so you don't have to._
 
 * Vorkath Helper
-	_Vorkath was easy enough, but now hes even more of a joke with these overlays._
+	_Counts Vorkath attacks, and which phases are coming._
 
 * War Calling Indicators
+	_War War War._
 
 * Whale Watchers
+	_A plugin to save whales in the wild._
 
 * Wild Locations
+    _Indicates the players current location in the wild and sends it to your current Clan Chat._
 
 * Zulrah Helper
 	_One of the harder bosses made trivial with a plugin showing you where to stand and what to pray._
