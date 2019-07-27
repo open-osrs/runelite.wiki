@@ -156,4 +156,4 @@ It is rather easy to work around by opening Task Manager and killing java proces
 that aren't idea (the Gradle daemon), then running the clean build tasks again.
 
 
-_Credits to[JourneyOver](https://github.com/JourneyOver) for this article_
+_Credits to [JourneyOver](https://github.com/JourneyOver) for this article._
