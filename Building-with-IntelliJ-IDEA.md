@@ -93,9 +93,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Running the project
 
-  Now locate _Project_ in sidebar and click that open project view, and expand the tree to `runelite/runelite-client/src/main/java/net/runelite/client`. And all you need to do now is right-click `RuneLite` class and select run, and you are done, RuneLite+ should open:
-
-  ![project-view-run-main](https://i.imgur.com/REebgPv.png)
+  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> application -> run` instead, then set up this task like you would for _build_. Then you can run it, and RuneLite+ will open!
 
   If you are having any issues with this step see [Troubleshooting](#troubleshooting) section.
 
