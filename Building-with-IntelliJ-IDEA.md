@@ -145,13 +145,12 @@ Open up settings and go to `Build, Execution, Deployment` -> `Compiler` -> `Anno
 
   Happy development!
 
-## An issue is currently known
+#### Check Gradle JVM Version
 
-[Gradle: Daemon not releasing file locks. #1119](https://github.com/runelite-extended/runelite/issues/1119)
-This is an intermittent bug that makes it impossible to rebuild after a failed build
+  If you are getting errors when trying to build with gradle make sure you're using the correct version of JDK in your gradle settings.
 
-It is rather easy to work around by opening Task Manager and killing java processes\
-that aren't idea (the Gradle daemon), then running the clean build tasks again.
+  Open up settings and go to `Build, Execution, Deployment` -> `Build Tools` -> `Gradle` -> `Gradle JVM`. Ensure you're using Java 1.8 .
 
+  ![gradle-jvm](https://i.imgur.com/wOUSp6l.png)
 
 _Credits to [JourneyOver](https://github.com/JourneyOver) for this article._
