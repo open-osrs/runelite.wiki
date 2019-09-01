@@ -153,4 +153,18 @@ Open up settings and go to `Build, Execution, Deployment` -> `Compiler` -> `Anno
 
   ![gradle-jvm](https://i.imgur.com/wOUSp6l.png)
 
+
+#### Check jre/lib/security/cacerts file
+
+  If you are getting otherwise unexplained errors with Gradle, especially after updating/replacing openJDK installation. I was getting obscure errors about being unable to read file stream of "checkstyle.xml". Ended being because the xml doctype pointed to "https://checkstyle.org/dtds/configuration_1_3.dtd" which was unreachable.
+
+It was only after nuking my .gradle and .m2 folders and trying to build from scratch that I received a useful error message.
+
+```
+Exception in thread "main" javax.net.ssl.SSLException: java.lang.RuntimeException: Unexpected error: java.security.InvalidAlgorithmParameter
+Exception: the trustAnchors parameter must be non-empty
+```
+
+I managed to fix the problem by copying the cacerts file from intellij's default jre to openjdk-9/lib/security and overwriting the existing file. 
+
 _Credits to [JourneyOver](https://github.com/JourneyOver) for this article._
