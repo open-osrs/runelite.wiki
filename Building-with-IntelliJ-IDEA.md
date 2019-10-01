@@ -15,17 +15,17 @@
 
 For working with this project, [IntelliJ IDEA](https://www.jetbrains.com/idea/download) is our recommended IDE and the one used by most collaborators. The free community edition has everything you'll need to start testing and contributing real improvements to the project.
 
-You can build RuneLite+ locally using [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (or above) as the codebase supports language features up to Java 8. [RuneLite mixins](https://github.com/runelite/runelite/wiki/Using-RuneLite's-mixins) are the exception - these are are limited to Java 6.
+You can build OpenOSRS locally using [JDK 11](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (or above) as the codebase supports language features up to Java 11. [RuneLite mixins](https://github.com/runelite/runelite/wiki/Using-RuneLite's-mixins) are the exception - these are are limited to Java 6.
 
 ## Importing the project
 
- After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone RuneLite+ repository from git:
+ After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone OpenOSRS repository from git:
 
  ![welcome-import-git](https://i.imgur.com/6xMT0uT.png)
 
- After clicking on that you will be greeted with prompt. You can either enter the RuneLite+ repository `https://github.com/runelite-extended/runelite` or your own GitHub fork, if you've created one.
+ After clicking on that you will be greeted with prompt. You can either enter the OpenOSRS repository `https://github.com/runelite-extended/runelite` or your own GitHub fork, if you've created one.
 
- **NOTE**: If you plan to make a Pull Request, you must fork the RuneLite+ repository, and clone from your fork.
+ **NOTE**: If you plan to make a Pull Request, you must fork the OpenOSRS repository, and clone from your fork.
 
  The prompt should look something like this (if you have issues with finding git.exe see [Troubleshooting](#troubleshooting) section):
 
@@ -63,9 +63,9 @@ You can build RuneLite+ locally using [JDK 8](http://www.oracle.com/technetwork/
 
 ## Building the project
 
-RuneLite+ is using [Gradle](https://gradle.org/) as build tool. It is used for dependency management, resource generation, running tests and any other tooling needed to properly build, run and deploy RuneLite+.
+OpenOSRS is using [Gradle](https://gradle.org/) as build tool. It is used for dependency management, resource generation, running tests and any other tooling needed to properly build, run and deploy OpenOSRS.
 
-So, to actually run RuneLite+, we first need to invoke Gradle.
+So, to actually run OpenOSRS, we first need to invoke Gradle.
 
 Locate _Gradle_ on right-side of the screen until you open something like this:
 
@@ -93,7 +93,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Running the project
 
-  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> application -> run` instead, then set up this task like you would for _build_. Then you can run it, and RuneLite+ will open!
+  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> application -> run` instead, then set up this task like you would for _build_. Then you can run it, and OpenOSRS will open!
 
   If you are having any issues with this step see [Troubleshooting](#troubleshooting) section.
 
@@ -107,7 +107,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Missing git
 
-  If you are getting error about `git.exe` (or `git` on linux and mac) missing, you will need to first download and install Git for your OS. Git is version control software and implementation that RuneLite+ uses to store and track history of it's source code. To download git, just [go here and select your OS version](https://git-scm.com/downloads).
+  If you are getting error about `git.exe` (or `git` on linux and mac) missing, you will need to first download and install Git for your OS. Git is version control software and implementation that OpenOSRS uses to store and track history of it's source code. To download git, just [go here and select your OS version](https://git-scm.com/downloads).
 
 ## Missing JDK
 
@@ -121,7 +121,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Client failing to start
 
-  If the client fails to boot or if the applet does not appear, try to rebuild the project by running the Gradle builder again. If that doesn't work, try closing intellij and re-opening it again and running `RuneLite` class again. If that also doesn't work, feel free to ask for helpin the discord server. Here are few helpful tips:
+  If the client fails to boot or if the applet does not appear, try to rebuild the project by running the Gradle builder again. If that doesn't work, try closing IntelliJ and re-opening it again and running `RuneLite` class again. If that also doesn't work, feel free to ask for helping the discord server. Here are few helpful tips:
 
 #### Enable annotation processing in settings
 
@@ -165,6 +165,6 @@ Exception in thread "main" javax.net.ssl.SSLException: java.lang.RuntimeExceptio
 Exception: the trustAnchors parameter must be non-empty
 ```
 
-I managed to fix the problem by copying the cacerts file from intellij's default jre to openjdk-9/lib/security and overwriting the existing file. 
+I managed to fix the problem by copying the cacerts file from IntelliJ's default jre to openjdk-9/lib/security and overwriting the existing file. 
 
 _Credits to [JourneyOver](https://github.com/JourneyOver) for this article._
