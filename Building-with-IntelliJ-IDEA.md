@@ -111,7 +111,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Missing JDK
 
-   If you are getting errors about missing JDK, make sure to install JDK 8 (see start of this page) and then navigate to _File_ -> _Project Structure_ like this:
+   If you are getting errors about missing JDK, make sure to install JDK 11 (see start of this page) and then navigate to _File_ -> _Project Structure_ like this:
 
    ![missing-jdk-project-structure](https://i.imgur.com/IzAKzOH.png)
 
