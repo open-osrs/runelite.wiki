@@ -21,13 +21,13 @@ Execute, in the directory you want to work within:
     git clone https://github.com/YOUR_USERNAME/runelite.git
     cd runelite/
 
-That will create a "runelite" directory in `some/directory/`. If you are using IntelliJ IDEA, follow [this guide](https://github.com/runelite-extended/runelite/wiki/Building-with-IntelliJ-IDEA) to get the project building.
+That will create a "runelite" directory in `some/directory/`. If you are using IntelliJ IDEA, follow [this guide](https://github.com/open-osrs/runelite/wiki/Building-with-IntelliJ-IDEA) to get the project building.
 
 ### Add the `upstream` remote if you haven't
 
 Execute, in the "runelite" directory you created earlier:
 
-    git remote add upstream https://github.com/runelite-extended/runelite.git
+    git remote add upstream https://github.com/open-osrs/runelite.git
 
 That will add a remote (a place you can access that has a copy of the repository) to your local copy of RuneLite.
 
