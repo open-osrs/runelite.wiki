@@ -23,7 +23,7 @@ You can build OpenOSRS locally using [JDK 11](http://www.oracle.com/technetwork/
 
  ![welcome-import-git](https://i.imgur.com/6xMT0uT.png)
 
- After clicking on that you will be greeted with prompt. You can either enter the OpenOSRS repository `https://github.com/runelite-extended/runelite` or your own GitHub fork, if you've created one.
+ After clicking on that you will be greeted with prompt. You can either enter the OpenOSRS repository `https://github.com/open-osrs/runelite` or your own GitHub fork, if you've created one.
 
  **NOTE**: If you plan to make a Pull Request, you must fork the OpenOSRS repository, and clone from your fork.
 
