@@ -1,4 +1,4 @@
-**Important!** Before attempting the steps below, make sure you have installed the latest RuneLitePlus Launcher! If you are unsure, simply reinstall the launcher.
+**Important!** Before attempting the steps below, make sure you have installed the latest OpenOSRS Launcher! If you are unsure, simply reinstall the launcher.
 
 # Table Of Contents
 - [Windows](#windows)
@@ -19,7 +19,7 @@ You can create desktop shortcut with "--mode=OFF" (without quotes) at the end of
 
 If you are on Windows using the official installer,copy the text below, save as a .bat file and run, amending the <FILEDIR>.
 ```
-start "" "<FILEDIR>\runeliteplus.jar" --mode=OFF
+start "" "<FILEDIR>\OpenOSRS.jar" --mode=OFF
 exit
 ```
 
@@ -27,7 +27,7 @@ exit
 
 Run cmd.exe (Windows Key + R) and paste this into the command prompt:
 ```
-java -jar <FILEDIR>\runeliteplus.jar --mode=OFF
+java -jar <FILEDIR>\OpenOSRS.jar --mode=OFF
 ```
 
 ## macOS
@@ -80,7 +80,7 @@ In the terminal, type:
 
 Press `ctrl+x` to exit, `y` if asked to save.
 
-Replace `/path/to/RuneLiteplus.jar` with the directory location your RuneLiteplus.jar is located. In my case, RuneLiteplus.jar was located in my `Documents` folder.
+Replace `/path/to/OpenOSRS.jar` with the directory location your OpenOSRS.jar is located. In my case, OpenOSRS.jar was located in my `Documents` folder.
 
 If RuneLite.sh is opening in Text Editor, Open `Files > Preferences > Behavior >`
 
@@ -93,12 +93,14 @@ Under `Executable Text Files`, Select `Run them` to run all .sh files, or `Ask w
 If you downloaded the `.jar` version of the launcher, run this:
 
 ```
-java -jar Location-of-RuneLiteplus.jar --mode=OFF
+java -jar Location-of-OpenOSRS.jar --mode=OFF
 ```
 
 ## Unofficial Distributions
 
 ### `runeliteplus-launcher` AUR package
+
+This information is likely outdated, because the client was renamed to OpenOSRS.
 
 If you downloaded the client via the `runeliteplus-launcher` package in Arch User Repository (AUR) execute this command:
 
@@ -116,5 +118,5 @@ Add `--mode=OFF` at the end of second line and save it, result should look like 
 
 ```
 #!/bin/sh
-exec $JAVA_HOME/bin/java -jar /app/share/RuneLiteplus.jar --mode=OFF
+exec $JAVA_HOME/bin/java -jar /app/share/OpenOSRS.jar --mode=OFF
 ```
