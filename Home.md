@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/OVRdQBz.png)
 
-## Welcome to the [RuneLitePlus](https://www.runelitepl.us) wiki!
+## Welcome to the [OpenOSRS](http://openosrs.com) wiki!
 
 This wiki is used to answer commonly-asked questions about the client. See the sidebar on the right side for links to plugin and guides.
 
