@@ -1,4 +1,4 @@
-![](https://i.imgur.com/OVRdQBz.png)
+![](https://i.imgur.com/eO9oXt2.png)
 
 ## Welcome to the [OpenOSRS](http://openosrs.com) wiki!
 
