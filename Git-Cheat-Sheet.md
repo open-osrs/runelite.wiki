@@ -15,7 +15,7 @@ You want to download *your* repo that you forked from the main project.
 
 Add remote (You should add the main project as a remote)
     git remote add REMOTE_NAME https://github.com/SOME_PERSON/SOME_PROJECT.git
-    git remote add upstream https://github.com/runelite-extended/runelite.git
+    git remote add upstream https://github.com/open-osrs/runelite.git
 
 Rename remote
     git remote rename OLD_REMOTE_NAME NEW_REMOTE_NAME
