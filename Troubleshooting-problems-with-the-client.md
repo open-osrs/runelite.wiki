@@ -23,7 +23,7 @@ To find logs, do one of the following things:
 
 If you see `error fetching bootstrap` in `launcher.log` you are unable to connect to RL servers to get the bootstrap for startup.
 The error will be accompanied by an exception
-- `ConnectException: Connection timed out` - this is caused by either a firewall blocking the connection or a routing issue, try adding an exception in your firewall for runeliteplus, reseting/changing your current network, or use a VPN.
+- `ConnectException: Connection timed out` - this is caused by either a firewall blocking the connection or a routing issue, try adding an exception in your firewall for OpenOSRS, reseting/changing your current network, or use a VPN.
 - `IOException: Server returned HTTP response code: 403` - this means the server has seen your request but is denying you, in our case that would be cloudflare intentionally blocking your connection for whatever reason.  Try changing networks, using a VPN, or contacting cloudflare to ask why you are getting blocked.
 - `SSLHandshakeException: Received fatal alert: handshake_failure` - this is caused by java certs not matching refer to [Problems with accessing API](#problems-with-accessing-api) or downgrade your java version to 8
 - `SignatureException: Signature length not correct: got 0 but was expecting 512` - this is caused by your router or some other software middle manning the connection to the RL server, try logging into your router to disable that "feature" or contact your isp to ask what they are doing.
@@ -43,7 +43,7 @@ sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
 ```
 ## Launcher immediately closing
 
-If you see `ConnectionException` in `launcher.log` this most likely means that launcher is trying to use Ipv6 instead of Ipv4 when connecting to RuneLiteplus repository. If you downloaded launcher before July 7th 2018, redownload it from https://runelitepl.us.
+If you see `ConnectionException` in `launcher.log` this most likely means that launcher is trying to use Ipv6 instead of Ipv4 when connecting to OpenOSRS repository. If you downloaded launcher before July 7th 2018, redownload it from https://runelitepl.us.
 
 ## Settings being reset
 
@@ -95,13 +95,13 @@ This looks like bug with JDK 10+. The solution is either to downgrade to JDK 8 (
 
 ## PulseAudio forcibly taken over by client
 
-If RuneLiteplus is taking over your entire PulseAudio, then you're likely missing "pulseaudio-alsa". Getting that package should resolve any sound conflicts, you can now listen to sounds and play music on your browser again.
+If OpenOSRS is taking over your entire PulseAudio, then you're likely missing "pulseaudio-alsa". Getting that package should resolve any sound conflicts, you can now listen to sounds and play music on your browser again.
 
 ## Client crashing on login
 
 This is probably related to some versions of vanilla client, there are few possible solutions
 
-- Login to vanilla (OSRS) client and move (try teleporting to Lumbridge for example) and then login back to RuneLitePlus
+- Login to vanilla (OSRS) client and move (try teleporting to Lumbridge for example) and then login back to OpenOSRS
 - Try installing the 32-bit version instead of the 64-bit version
 - Try running the .jar (all platforms) version with latest Java version
 - See [Client closing when loading](#client-closing-when-loading)
