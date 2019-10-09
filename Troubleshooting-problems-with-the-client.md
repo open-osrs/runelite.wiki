@@ -43,7 +43,7 @@ sudo /var/lib/dpkg/info/ca-certificates-java.postinst configure
 ```
 ## Launcher immediately closing
 
-If you see `ConnectionException` in `launcher.log` this most likely means that launcher is trying to use Ipv6 instead of Ipv4 when connecting to OpenOSRS repository. If you downloaded launcher before July 7th 2018, redownload it from https://runelitepl.us.
+If you see `ConnectionException` in `launcher.log` this most likely means that launcher is trying to use Ipv6 instead of Ipv4 when connecting to OpenOSRS repository. If you downloaded launcher before July 7th 2018, redownload it from https://openosrs.com.
 
 ## Settings being reset
 
