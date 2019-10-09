@@ -2,7 +2,7 @@
 
 # Getting started
 
-### Users who build RuneLitePlus will have to re-import the project using the Gradle structure.  
+### Users who build OpenOSRS will have to re-import the project using the Gradle structure.  
 Create a new execution configuration, select the root project and run the "build" task.  
 Tests are currently broken so it is necessary to use the "-x test" argument to skip them.  
 
