@@ -26,4 +26,4 @@ After installing and restarting IDEA, then go to File->Settings->Other Settings-
 
 Make sure you check the Active box next to your checkstyle to enable it.
 
-![checkstyle location](https://i.imgur.com/joBzEoK.gifv)
+![checkstyle location](https://i.imgur.com/9gWqQjm.png)
