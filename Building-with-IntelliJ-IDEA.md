@@ -79,7 +79,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
  ![project-gradle-build-save](https://i.imgur.com/auIteqH.png)
 
- Tests are currently broken so it is necessary to add `-x test` to arguments to skip them (You can append `-x:client:checkstyleMain` to `-x test` to skip checkstyles if you need to) and then press OK
+ Tests are currently broken so it is necessary to add `-x test` to arguments to skip them (You can append `-x checkstyleMain` to `-x test` to skip checkstyles if you need to) and then press OK
 
  After press the icon that looks like a play button and wait until you have a build success
 
