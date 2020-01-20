@@ -149,7 +149,7 @@ Open up settings and go to `Build, Execution, Deployment` -> `Compiler` -> `Anno
 
   If you are getting errors when trying to build with gradle make sure you're using the correct version of JDK in your gradle settings.
 
-  Open up settings and go to `Build, Execution, Deployment` -> `Build Tools` -> `Gradle` -> `Gradle JVM`. Ensure you're using Java 1.8 .
+  Open up settings and go to `Build, Execution, Deployment` -> `Build Tools` -> `Gradle` -> `Gradle JVM`. Ensure you're using Java 11.
 
   ![gradle-jvm](https://i.imgur.com/wOUSp6l.png)
 
