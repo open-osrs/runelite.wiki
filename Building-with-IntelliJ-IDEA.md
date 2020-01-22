@@ -93,7 +93,7 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ## Running the project
 
-  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> application -> run` instead, then set up this task like you would for _build_. Then you can run it, and OpenOSRS will open!
+  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> openosrs-> run` instead, then set up this task like you would for _build_. Then you can run it, and OpenOSRS will open!
 
   If you are having any issues with this step see [Troubleshooting](#troubleshooting) section.
 
