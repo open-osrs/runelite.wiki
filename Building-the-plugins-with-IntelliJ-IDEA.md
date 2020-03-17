@@ -57,6 +57,7 @@ Warning: This guide is not setup to be used with GitHub as I don't personally us
 13. Choose a folder path of your preference and replace `../release/` with it, for example `C:/Users/TOM-PC/IdeaProjects/plugin jar` **Make sure you replace \ with /.**
 
 14. You can now close the `build.gradle.kts` file. Open the Gradle tab on the right side, and expand OpenOSRS > Tasks > build, and right click the build file, select `Edit runelite[build]` _(If there is only create, choose that option instead, although if you following the Client build guide in the link above, it should be edit.)_
+If you cant find `Edit runelite[build]` try looking at the top right of the page. There should be a dropdown menu, select edit configurations.
 
 ![14.](https://i.imgur.com/z9FrrPh.png)
 
