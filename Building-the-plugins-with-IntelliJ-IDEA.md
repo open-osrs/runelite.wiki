@@ -61,7 +61,7 @@ If you cant find `Edit runelite[build]` try looking at the top right of the page
 
 ![14.](https://i.imgur.com/z9FrrPh.png)
 
-15. The `Edit Run Configuration 'runelite [build]' menu should now be open, inside the Arguments text box, replace `-x test` with `publishToMavenLocal :runelite-client:publishToMavenLocal :runelite-api:publishToMavenLocal :http-api:publishToMavenLocal -x test -x checkstyleMain`.
+15. The `Edit Run Configuration` 'runelite [build]' menu should now be open, inside the Arguments text box, replace `-x test` with `publishToMavenLocal :runelite-client:publishToMavenLocal :runelite-api:publishToMavenLocal :http-api:publishToMavenLocal -x test -x checkstyleMain`.
 
 16. Left click the + icon below the `Before launch: Activate tool window` tab, and select `Run Gradle task`.
 
