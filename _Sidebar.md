@@ -17,6 +17,7 @@
 * **Developer's Guide**
   * **Setting up development environment**
     * [[Building with IntelliJ IDEA]]
+    * [[Building the plugins with IntelliJ IDEA]]
     * [[Checkstyle with IntelliJ IDEA]]
     * [[Code Conventions]]
   * **Using Git with RuneLite**
