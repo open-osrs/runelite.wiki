@@ -17,10 +17,10 @@ For working with this project, [IntelliJ IDEA](https://www.jetbrains.com/idea/do
 
 You can build OpenOSRS locally using JDK 11 (or above) as the codebase supports language features up to Java 11. [RuneLite mixins](https://github.com/runelite/runelite/wiki/Using-RuneLite's-mixins) are the exception - these are are limited to Java 7.
 
-Direct JDK 11 Download Links: 
-Linux (x64) - https://bit.ly/30NCtps
-MacOS (x64) - https://bit.ly/30LmFDM
-Windows (x64) - https://bit.ly/2oNzf85
+Direct JDK 11 Download Links:  
+Linux (x64) - https://bit.ly/30NCtps  
+MacOS (x64) - https://bit.ly/30LmFDM  
+Windows (x64) - https://bit.ly/2oNzf85  
 Windows (x86) - https://bit.ly/34GqH2R
 
 ## Importing the project
