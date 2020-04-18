@@ -67,13 +67,16 @@ If you cant find `Edit runelite[build]` try looking at the top right of the page
 
 ![16.](https://i.imgur.com/UllBCf5.png)
 
-17. Click the Folder icon with the blue square, scroll down and select OpenOSRS Plugins. Inside the Gradle project: text box should now say `plugins`, in the Tasks: text box, enter `build`, in the Arguments: text box, enter `-x test -x checkstyleMain`. If done right, you should see the same as the picture below.
+17. Click the Folder icon with the blue square, scroll down and select OpenOSRS Plugins. Inside the Gradle project: text box should now say `plugins`, in the Tasks: text box, enter `build`, in the Arguments: text box, enter `-x test -x checkstyleMain`. Repeat this step, but instead of `plugins` in the Gradle project text box, select the client and it will display `runelite`. In the Tasks edit box, you need to select the `publishToMavenLocal` task.
+
+If done right, you should see the same as the picture below.
 
 ![17.](https://i.imgur.com/sj3ywkq.png)
+![17.](https://i.imgur.com/YV2oyln.png)
 
 18. Press OK. If you have followed step 14-18 correctly, your runelite [build] should look like the picture below, if so, click OK.
 
-![18.](https://i.imgur.com/LAWhFMD.png)
+![18.](https://i.imgur.com/5QZVJ6y.png)
 
 Congratulations, you have now build the OpenOSRS Plugins. Earlier when you replaced `release` with your path of choice in the `build.gradle.kts` file, that's where the .jar files will be located, don't forget to copy and paste them into your `.runelite/externalmanager` folder to see the changes you have made.
 
