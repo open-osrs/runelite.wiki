@@ -24,3 +24,4 @@
   * **Using Git with RuneLite**
     * [[Beginner's Guide To Git]]
     * [[Git Cheat Sheet]]
+  * [[Using RuneLite's mixins]]
