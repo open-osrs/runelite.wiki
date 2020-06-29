@@ -45,7 +45,7 @@ withType<Jar> {
             doLast {
                 copy {
                     from("./build/libs/")
-                    into("C:/users/kyle/.runelite/externalmanager")
+                    into(System.getProperty("user.home") + "/.runelite/externalmanager")
                 }
             }
         }
