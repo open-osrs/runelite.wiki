@@ -4,14 +4,6 @@
   * [[Troubleshooting problems with the client]]
   * [[Disable Hardware Acceleration]]
   * [[Plugin Support]]
-* **Plugins**
-  * [[Account Switcher]]
-  * [[Aoe Warnings]]
-  * [[Alchemical Hydra]]
-  * [[Barbarian Assault+]]
-  * [[Blackjack]]
-  * [[CoX Helper]]
-  * [[Supplies tracker]]
 
 * **Developer's Guide**
   * **Setting up development environment**
