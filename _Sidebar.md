@@ -1,7 +1,6 @@
 # Table of Contents
 * **User Guide**
   * [[FAQ]]
-  * [[List of Features]]
   * [[Troubleshooting problems with the client]]
   * [[Disable Hardware Acceleration]]
   * [[Plugin Support]]
