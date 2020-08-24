@@ -4,7 +4,7 @@ This guide requires you to have built the OpenOSRS Client already, if not, pleas
 
 Warning: This guide is not setup to be used with GitHub as I don't personally use it, if someone wishes to edit the guide to please feel free to do so.
 
-1. Down the test folder from [https://github.com/TomMartow/external-plugin-OpenOSRS](https://github.com/TomMartow/external-plugin-OpenOSRS).
+1. Down the test folder from [https://github.com/open-osrs/example-external-plugin](https://github.com/open-osrs/example-external-plugin).
 
 2. Open IntelliJ IDEA and you will be presented with the `Welcome to IntelliJ IDEA` welcome screen, select `OpenOSRS`.
 
