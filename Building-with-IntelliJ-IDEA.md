@@ -8,8 +8,11 @@
 - [Conclusion](#conclusion)
 - [Troubleshooting](#troubleshooting)
   - [Missing git](#missing-git)
-  - [Missing JDK](#missing-jdk)
+  - [JDK Issues](#jdk-issues)
   - [Client failing to start](#client-failing-to-start)
+  - [Enable annotation processing](#enable-annotation-processing)
+  - [Update your fork](#update-your-fork)
+  - [Skip gradle tests](#skip-gradle-tests)
 
 # Getting started
 
@@ -18,54 +21,62 @@ For working with this project, [IntelliJ IDEA](https://www.jetbrains.com/idea/do
 You can build OpenOSRS locally using JDK 11 (or above) as the codebase supports language features up to Java 11. [RuneLite mixins](https://github.com/runelite/runelite/wiki/Using-RuneLite's-mixins) are the exception - these are are limited to Java 7.
 
 Direct JDK download links:  
-Linux (x64): https://bit.ly/2WnkOp6  
-MacOS (x64): https://bit.ly/3ex71m7  
-Windows (x64): https://bit.ly/32jQUpw  
-Windows (x86): https://bit.ly/3j5Qh9c  
+[Linux (x64)](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_x64_linux_hotspot_11.0.8_10.tar.gz)  
+[MacOS (x64)](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_x64_mac_hotspot_11.0.8_10.pkg)  
+[Windows (x64)](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_x64_windows_hotspot_11.0.8_10.msi)  
+[Windows (x86)](https://github.com/AdoptOpenJDK/openjdk11-binaries/releases/download/jdk-11.0.8%2B10/OpenJDK11U-jdk_x86-32_windows_hotspot_11.0.8_10.msi)  
 
 ## Importing the project
 
- After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone OpenOSRS repository from git:
+After launching IntelliJ IDEA for first time, you will see IntelliJ welcome window. You will now need to clone OpenOSRS repository from git:
 
- ![welcome-import-git](https://i.imgur.com/6xMT0uT.png)
+![welcome-import-git](https://i.imgur.com/NdmFPtO.png)
 
- After clicking on that you will be greeted with prompt. You can either enter the OpenOSRS repository `https://github.com/open-osrs/runelite` or your own GitHub fork, if you've created one.
+After clicking on that you will be greeted with prompt. You can either enter the OpenOSRS repository `https://github.com/open-osrs/runelite` or your own GitHub fork, if you've created one.
 
- **NOTE**: If you plan to make a Pull Request, you must fork the OpenOSRS repository, and clone from your fork.
+**NOTE**: If you plan to make a Pull Request, you must fork the OpenOSRS repository, and clone from your fork. You can do this by navigating to https://github.com/open-osrs/runelite and clicking the fork button.
 
- The prompt should look something like this (if you have issues with finding git.exe see [Troubleshooting](#troubleshooting) section):
+The prompt should look something like this (if you have issues with finding git.exe see [Troubleshooting](#troubleshooting) section):
 
- ![welcome-clone-project](https://i.imgur.com/ySb5fOL.png)
+![welcome-clone-project](https://i.imgur.com/xDVy8v8.png)
 
- Click _Test_ to verify if your entered URL is correct and then click on _Clone_. Now IntelliJ should start cloning the repository:
+Click _Clone_. Now IntelliJ should start cloning the repository:
 
- ![welcome-cloning-project](https://i.imgur.com/yQUlS3h.png)
+![welcome-cloning-project](https://i.imgur.com/BZfV7wK.png)
 
- After the cloning process is done you should be greeted with prompt asking you if you want to open the project, just click _Yes_:
+If everything went well, you should be able to see something like this:
 
- ![after-clone-yes-no](https://i.imgur.com/BOTzKCt.png)
+![after-clone-fresh-project](https://i.imgur.com/qbbDsxt.png)
 
- After clicking _Yes_ you might get greeted with another window, just click on _OK_:
+The current status is shown at **(1)**. Wait until this finishes and no longer shows any text like "Indexing" or "Importing dependencies".
 
-![after-clone-yes-no2](https://i.imgur.com/DOADnms.png)
+The gradle sync status is shown at **(2)**. This should show success. If not check the [Java version](#jdk-issues) section under Troubleshooting.
 
- If everything went well, you should be able to see something like this:
+The project view is shown at **(3)**. If this is not visible you can click "Project" in the sidebar to reveal it.
 
- ![after-clone-fresh-project](https://i.imgur.com/mgeqwVD.png)
+The gradle sidebar is shown at **(4)**. This will show all Gradle tasks, which we'll get back to later.
+
+Press the Build button **(5)** to test if the import succeeded.
 
 ## Installing Lombok
 
- When first viewing the project in IntelliJ IDEA you may come across this error:
+When first viewing the project in IntelliJ IDEA you may come across this error:
 
- ![missing-lombok-errors](https://i.imgur.com/a1YDonV.png)
+![missing-lombok-errors](https://i.imgur.com/a1YDonV.png)
 
- This is because you do not have the [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin) installed.
+This is because you do not have the [Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok-plugin) installed.
 
- Navigate to the **Plugins** tab under the **File > Settings** menu (**IntelliJ IDEA > Preferences** for Mac). Click the **Marketplace** button and search for **Lombok** to find it. Install the plugin and restart IntelliJ IDEA.
+Navigate to the **Plugins** tab under the **File > Settings** menu (**IntelliJ IDEA > Preferences** for Mac). Click the **Marketplace** button and search for **Lombok** to find it. Install the plugin and restart IntelliJ IDEA.
 
- ![installing-lombok](https://i.imgur.com/PxzpCcO.png)
+![installing-lombok](https://i.imgur.com/PxzpCcO.png)
 
- Success! You should no longer be getting `Cannot resolve symbol` or `Cannot resolve method` errors.
+If you then get the following dialog, click Enable:
+
+![enable-annotation-processing-dialog](https://i.imgur.com/K53iE0M.png)
+
+If you did not see this dialog but still have issues, see [Enable annotation processing](#enable-annotation-processing).
+
+Success! You should no longer be getting `Cannot resolve symbol` or `Cannot resolve method` errors.
 
 ## Building the project
 
@@ -75,94 +86,99 @@ So, to actually run OpenOSRS, we first need to invoke Gradle.
 
 Locate _Gradle_ on right-side of the screen until you open something like this:
 
- ![project-gradle-view](https://i.imgur.com/bpiFeH5.png)
+![project-gradle-view](https://i.imgur.com/peE1DTV.png)
 
- Standard Gradle goal is _build_ so let's run that. Locate _Tasks_ project in dropdown and navigate to `Tasks -> build -> build` and right-click the option and select `Create runelite [build]`:
+Navigate to **Tasks > build > build**, right-click and select `Create runelite [build]`:
 
- ![create-gradle-build](https://i.imgur.com/Ad5r6Le.png)
+![create-gradle-build](https://i.imgur.com/Ad5r6Le.png)
 
- A window like this should pop-up.
+A window like this should pop-up.
 
- ![project-gradle-build-save](https://i.imgur.com/auIteqH.png)
+![project-gradle-build-save](https://i.imgur.com/auIteqH.png)
 
- Tests are currently broken so it is necessary to add `-x test` to arguments to skip them (You can append `-x checkstyleMain` to `-x test` to skip checkstyles if you need to) and then press OK
+Modify the **Tasks** and change it to:
 
- After press the icon that looks like a play button and wait until you have a build success
+```
+build publishToMavenLocal :runelite-client:publishToMavenLocal :runelite-api:publishToMavenLocal :http-api:publishToMavenLocal
+```
 
- ![project-gradle-build-run](https://i.imgur.com/0Z6FXFr.png)
+You can choose to skip running the unit tests for each build, which will speed them up greatly. However, if you intend to submit a pull request you must ensure the tests pass! If you do choose to skip the tests you can append `-x test` to the **Arguments**.
 
- If you are having issues with missing JDK see [Troubleshooting](#troubleshooting) section.
+If you do not intend to to submit a pull request, you may also choose to append `-x checkStyleMain -x checkStyleTest -x modernizer` to the **Arguments** to not be held to our coding standards.
 
- Now, we need to tell IntelliJ to pick up changes based on Gradle build (it should do that automatically, but sometimes it doesnt). So, still in same Gradle window, just click the Refresh icon:
+Finally press the icon that looks like a play button and wait until you have a build success
 
- ![project-gradle-refresh](https://i.imgur.com/qUDDMRg.png)
+![project-gradle-build-run](https://i.imgur.com/0Z6FXFr.png)
+
+If you are having issues see the [Troubleshooting](#troubleshooting) section.
+
+Now, we need to tell IntelliJ to pick up changes based on Gradle build (it should do that automatically, but sometimes it doesnt). So, still in same Gradle window, just click the Refresh icon:
+
+![project-gradle-refresh](https://i.imgur.com/qUDDMRg.png)
 
 ## Running the project
 
-  Running the project is very simple, simply do the same as the _build_ steps, but navigate to `Tasks -> openosrs-> run` instead, then set up this task like you would for _build_. Then you can run it, and OpenOSRS will open!
+Running the project is very simple, simply do the same as the _build_ steps, but navigate to **Tasks > openosrs > run** instead, then set up this task like you would for _build_. Then you can run it, and OpenOSRS will open!
 
-  If you are having any issues with this step see [Troubleshooting](#troubleshooting) section.
+If you are having any issues with this step see the [Troubleshooting](#troubleshooting) section.
 
 ## Conclusion
 
-   Success! You can switch between running the client and building the Gradle project by switching between the **RuneLite** configuration and your custom Gradle configuration (should be named _runelite [build]_ by default):
+Success! You can switch between running and building the client by selecting the build configuration:
 
-   ![select-run-config](https://i.imgur.com/v9ykw3M.png)
+![select-run-config](https://i.imgur.com/FDnip9G.png)
 
 # Troubleshooting
 
 ## Missing git
 
-  If you are getting error about `git.exe` (or `git` on linux and mac) missing, you will need to first download and install Git for your OS. Git is version control software and implementation that OpenOSRS uses to store and track history of it's source code. To download git, just [go here and select your OS version](https://git-scm.com/downloads).
+If you are getting error about `git.exe` (or `git` on linux and mac) missing, you will need to first download and install Git for your OS. Git is version control software and implementation that OpenOSRS uses to store and track history of it's source code. To download git, just [go here and select your OS version](https://git-scm.com/downloads).
 
-## Missing JDK
+## JDK Issues
 
-   If you are getting errors about missing JDK, make sure to install JDK 11 (see start of this page) and then navigate to _File_ -> _Project Structure_ like this:
+If you are getting errors about missing or incorrect JDK versions, make sure to install JDK 11 (see the start of this page).
 
-   ![missing-jdk-project-structure](https://i.imgur.com/IzAKzOH.png)
+Then navigate to **File > Settings > Build, Execution, Deployment > Build Tools > Gradle** and ensure the Gradle JVM is set to Java 11 (or later):
 
-   Then press _+_ button and _Add JDK_ and locate directory of your installed JDK:
+![gradle-sdk](https://i.imgur.com/jhJV84v.png)
 
-   ![missing-jdk-add](https://i.imgur.com/ZRHDAk3.png)
+Also navigate to **File > Project Structure** and ensure the Project SDK is set to Java 11 (or later):
+
+![project-sdk](https://i.imgur.com/cBNrdc5.png)
 
 ## Client failing to start
 
-  If the client fails to boot or if the applet does not appear, try to rebuild the project by running the Gradle builder again. If that doesn't work, try closing IntelliJ and re-opening it again and running `RuneLite` class again. If that also doesn't work, feel free to ask for helping the discord server. Here are few helpful tips:
+If the client fails to boot or if the applet does not appear, try to rebuild the project by running the Gradle builder again. If that doesn't work, try closing IntelliJ and re-opening it again and running `RuneLite` class again. If that also doesn't work, feel free to ask for helping the discord server. Here are few helpful tips:
 
-#### Enable annotation processing in settings
+### Enable annotation processing
 
 Open up settings and go to `Build, Execution, Deployment` -> `Compiler` -> `Annotation Processors` and then enable `annotation processing`
 
-  ![enable-annotations](https://media.discordapp.net/attachments/575130572955975691/603811969858011138/unknown.png)
+![enable-annotations](https://media.discordapp.net/attachments/575130572955975691/603811969858011138/unknown.png)
 
-#### Make sure your branch is up to date with master
+### Update your fork
 
-  To sync your fork simply run
+To sync your fork simply run
 
-    git checkout master && git fetch upstream && git rebase upstream/master && git checkout -&& git rebase -
+    git fetch upstream
+    git merge upstream/master
 
-  or update the project from IntelliJ:
+or update the project from IntelliJ:
 
-  ![update-project](https://i.imgur.com/69R580v.png)
+![update-project](https://i.imgur.com/69R580v.png)
 
-#### Run gradle with -x test
+### Skip gradle tests
 
-  Typically your build will look like `tasks: build` `Arguments: -x test`
+This will skip the tests, which may 
 
-  Happy development!
+Typically your build will look like `tasks: build` `Arguments: -x test`
 
-#### Check Gradle JVM Version
-
-  If you are getting errors when trying to build with gradle make sure you're using the correct version of JDK in your gradle settings.
-
-  Open up settings and go to `Build, Execution, Deployment` -> `Build Tools` -> `Gradle` -> `Gradle JVM`. Ensure you're using Java 11.
-
-  ![gradle-jvm](https://i.imgur.com/wOUSp6l.png)
+Happy development!
 
 
-#### Check jre/lib/security/cacerts file
+### Check jre/lib/security/cacerts file
 
-  If you are getting otherwise unexplained errors with Gradle, especially after updating/replacing openJDK installation. I was getting obscure errors about being unable to read file stream of "checkstyle.xml". Ended being because the xml doctype pointed to "https://checkstyle.org/dtds/configuration_1_3.dtd" which was unreachable.
+If you are getting otherwise unexplained errors with Gradle, especially after updating/replacing openJDK installation. I was getting obscure errors about being unable to read file stream of "checkstyle.xml". Ended being because the xml doctype pointed to "https://checkstyle.org/dtds/configuration_1_3.dtd" which was unreachable.
 
 It was only after nuking my .gradle and .m2 folders and trying to build from scratch that I received a useful error message.
 
@@ -172,5 +188,3 @@ Exception: the trustAnchors parameter must be non-empty
 ```
 
 I managed to fix the problem by copying the cacerts file from IntelliJ's default jre to openjdk-9/lib/security and overwriting the existing file. 
-
-_Credits to [JourneyOver](https://github.com/JourneyOver) for this article._
