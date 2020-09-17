@@ -1,8 +1,8 @@
 # Table of Contents
 - [Common Bugs](#common-bugs)
 - [What is open source?](#what-is-open-source)
-- [Will using RuneLite get me banned?](#will-using-OpenOSRS-get-me-banned)
-- [How often is RuneLite updated?](#how-often-is-OpenOSRS-updated)
+- [Will using OpenOSRS get me banned?](#will-using-OpenOSRS-get-me-banned)
+- [How often is OpenOSRS updated?](#how-often-is-OpenOSRS-updated)
 - [Where can I find the logs, screenshots, or configurations?](#where-can-i-find-the-logs-screenshots-or-configurations)
 - [How do I build OpenOSRS?](#how-do-i-build-OpenOSRS)
 - [Will there be a OpenOSRS mobile client?](#will-there-be-a-OpenOSRS-mobile-client)
