@@ -50,7 +50,7 @@ If everything went well, you should be able to see something like this:
 
 The current status is shown at **(1)**. Wait until this finishes and no longer shows any text like "Indexing" or "Importing dependencies".
 
-The gradle sync status is shown at **(2)**. This should show success. If not check the [Java version](#jdk-issues) section under Troubleshooting.
+The gradle sync status is shown at **(2)**. This should show success. If not check the [JDK Issues](#jdk-issues) section under Troubleshooting.
 
 The project view is shown at **(3)**. If this is not visible you can click "Project" in the sidebar to reveal it.
 
