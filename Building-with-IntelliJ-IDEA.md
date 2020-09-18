@@ -13,6 +13,8 @@
   - [Enable annotation processing](#enable-annotation-processing)
   - [Update your fork](#update-your-fork)
   - [Skip gradle tests](#skip-gradle-tests)
+- [Advanced](#advanced)
+  - [RS Injection Assist](#rs-injection-assist)
 
 # Getting started
 
@@ -127,6 +129,12 @@ If you are having any issues with this step see the [Troubleshooting](#troublesh
 Success! You can switch between running and building the client by selecting the build configuration:
 
 ![select-run-config](https://i.imgur.com/FDnip9G.png)
+
+# Advanced
+
+## RS Injection Assist
+
+There is a custom IntelliJ plugin that aids navigating the `runescape-client` and `runelite-mixins` repository their imports & exports: https://plugins.jetbrains.com/plugin/14808-rs-injection-assist
 
 # Troubleshooting
 
