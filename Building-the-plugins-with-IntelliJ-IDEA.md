@@ -44,6 +44,8 @@ Wait for the import to complete, then in the **Gradle** panel navigate to **Open
 
 Change **Tasks** to: `build copyDeps publishToMavenLocal`
 
+**Note:** The above tasks work for the official OpenOSRS Plugins repo. If you're building another repo, they might not have the `copyDeps` or `publishToMavenLocal` goals available. If you get errors regarding these goals, you can omit them here or contact the repository owner.
+
 You may also choose to skip the tests by changing **Arguments** to: `-x test`
 
 Press **Ok** and run the build to verify.
@@ -58,9 +60,13 @@ The most simple option is to manually copy the plugin files from the `plugins/re
 
 ### Automatic copy
 
+**Note:** The following works for the official OpenOSRS Plugins repo. If you're building another repo, they might not have the `releaseToExternalmanager` property available.
+
 You can have Gradle automatically copy the plugin file to your externalmanager folder every time you build. To do so modify your `plugins [build]` configuration and add `-PreleaseToExternalmanager=all` to **Arguments**. Alternatively you can provide a comma-separated list of plugin names to copy (e.g. `-PreleaseToExternalmanager=worldmap,xpglobes`).
 
 ### Running from source
+
+**Note:** The following works for the official OpenOSRS Plugins repo. If you're building another repo, they might not be structured correctly or have the `copyDeps` build goal available.
 
 This will allow you to make full use of IntelliJs hot reload functionality, allowing you to develop your plugin while almost never having to restart the client.
 
