@@ -6,6 +6,8 @@
 - [Building the project](#building-the-project)
 - [Running the project](#running-the-project)
 - [Conclusion](#conclusion)
+- [Advanced](#advanced)
+  - [RS Injection Assist](#rs-injection-assist)
 - [Troubleshooting](#troubleshooting)
   - [Missing git](#missing-git)
   - [JDK Issues](#jdk-issues)
@@ -13,8 +15,6 @@
   - [Enable annotation processing](#enable-annotation-processing)
   - [Update your fork](#update-your-fork)
   - [Skip gradle tests](#skip-gradle-tests)
-- [Advanced](#advanced)
-  - [RS Injection Assist](#rs-injection-assist)
 
 # Getting started
 
