@@ -89,11 +89,9 @@ Then start the project in debug mode:
 
 ![run-debug](https://i.imgur.com/j68DEnK.png)
 
-You should see all plugins get loaded, and the **Configuration** tab should have a reload symbol next to each plugin.
+You should see all plugins get loaded, and the **Configuration** tab should have a reload symbol next to each plugin. This button will disable the plugin, unload it, reload it, and re-enable it.
 
 ![client-reload](https://i.imgur.com/zRZN5mQ.png)
-
-Now you can enjoy hot reloading!
 
 #### Hot reloading example
 
