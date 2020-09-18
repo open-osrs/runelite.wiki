@@ -138,6 +138,8 @@ Finally if you intend to contribute to the project, check out the [Code Conventi
 
 There is a custom IntelliJ plugin that aids navigating the `runescape-client` and `runelite-mixins` repository their imports & exports: https://plugins.jetbrains.com/plugin/14808-rs-injection-assist
 
+[Demo video](https://i.imgur.com/cfO6CVR.gifv)
+
 # Troubleshooting
 
 ## Missing git
