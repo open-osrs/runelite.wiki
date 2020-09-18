@@ -26,6 +26,8 @@ Press **Ok** and run the `runelite [build]` configuration. You will have to re-r
 
 ## Initial plugin repository setup
 
+**Note:** The following steps can be repeated for each plugin repository you wish to work on. You should always start with the official https://github.com/open-osrs/plugins repository, as many others depend on it.
+
 Once this is complete and the build succeeded go to **File > Close project**
 
 Back at the IntelliJ welcome screen choose **Get from Version Control** and clone the https://github.com/open-osrs/plugins repository. Take note of where it is downloaded to.
@@ -57,3 +59,62 @@ The most simple option is to manually copy the plugin files from the `plugins/re
 ### Automatic copy
 
 You can have Gradle automatically copy the plugin file to your externalmanager folder every time you build. To do so modify your `plugins [build]` configuration and add `-PreleaseToExternalmanager=all` to **Arguments**. Alternatively you can provide a comma-separated list of plugin names to copy (e.g. `-PreleaseToExternalmanager=worldmap,xpglobes`).
+
+### Running from source
+
+This will allow you to make full use of IntelliJs hot reload functionality, allowing you to develop your plugin while almost never having to restart the client.
+
+Modify your `runelite [run]` configuration's environment variables:
+
+![env-var](https://i.imgur.com/nM77mx6.png)
+
+Set the `PLUGIN_DEVELOPMENT_PATH` environment variable to a semicolon separated list of your plugin repositories.
+
+For example, if your folder stucture is:
+
+```
+C:\code\openosrs\
+├──runelite
+├──plugins
+└──some-other-plugin-repo
+```
+
+Then you could set `PLUGIN_DEVELOPMENT_PATH=../plugins;../some-other-plugin-repo`. Alternatively you could use absolute paths.
+
+Once done run a build:
+
+![run-build](https://i.imgur.com/UAXg812.png)
+
+Then start the project in debug mode:
+
+![run-debug](https://i.imgur.com/j68DEnK.png)
+
+You should see all plugins get loaded, and the **Configuration** tab should have a reload symbol next to each plugin.
+
+![client-reload](https://i.imgur.com/zRZN5mQ.png)
+
+Now you can enjoy hot reloading!
+
+#### Hot reloading example
+
+When making code changes in your plugin you can recompile just that plugin module, which will be considerably faster than recompiling the entire project:
+
+![recompile-module](https://i.imgur.com/mYXZK3L.png)
+
+IntelliJ will ask you if you want to hot reload:
+
+![hot-reload](https://i.imgur.com/1y6kflx.png)
+
+Say **Yes**.
+
+Depending on your changes you will either see a green prompt:
+
+![hot-reload-success](https://i.imgur.com/Vww9wqX.png)
+
+Or a red prompt:
+
+![hot-reload-fail](https://i.imgur.com/IVaYhuq.png)
+
+When the prompt is red you must do a full reload of your plugin, by clicking the reload button in the client's **Configuration** tab.
+
+When the prompt is green your change was successfully hot reloaded. However, depending on the kind of change, you must still restart your plugin using the reload button in the client's **Configuration** tab.
