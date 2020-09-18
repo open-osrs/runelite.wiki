@@ -130,6 +130,8 @@ Success! You can switch between running and building the client by selecting the
 
 ![select-run-config](https://i.imgur.com/FDnip9G.png)
 
+Finally if you intend to contribute to the project, check out the [Code Conventions](https://github.com/open-osrs/runelite/wiki/Code-Conventions).
+
 # Advanced
 
 ## RS Injection Assist
