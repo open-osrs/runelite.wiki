@@ -85,7 +85,7 @@ C:\code\openosrs\
 └──some-other-plugin-repo
 ```
 
-Then you could set `PLUGIN_DEVELOPMENT_PATH=../plugins;../some-other-plugin-repo`. Alternatively you could use absolute paths.
+Then you could set `PLUGIN_DEVELOPMENT_PATH=../plugins\;../some-other-plugin-repo`. Alternatively you could use absolute paths.
 
 Once done run a build:
 
