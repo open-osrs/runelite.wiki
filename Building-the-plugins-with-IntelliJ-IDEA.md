@@ -39,7 +39,7 @@ Go to **File > Close project** and choose the **OpenOSRS** project (the client).
 Expand the **Gradle** panel on the right side of the IntelliJ window. Click the **+** symbol and navigate to the plugin repository folder, and select the `build.gradle.kts`
 
 Wait for the import to complete, then in the **Gradle** panel navigate to **OpenOSRS Plugins > Tasks > build > build**, right-click and select `Create 'plugins [build]'`.
-https://gyazo.com/f7518cba7f2f84b4794073e6551bcad3
+![](https://gyazo.com/f7518cba7f2f84b4794073e6551bcad3)
 
 Change **Tasks** to: `build copyDeps publishToMavenLocal`
 
