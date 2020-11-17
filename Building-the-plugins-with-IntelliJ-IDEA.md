@@ -28,8 +28,6 @@ Press **Ok** and run the `runelite [build]` configuration. You will have to re-r
 
 **Note:** The following steps can be repeated for each plugin repository you wish to work on. You should always start with the official https://github.com/open-osrs/plugins repository, as many others depend on it.
 
-Once this is complete and the build succeeded go to **File > Close project**
-
 Back at the IntelliJ welcome screen choose **Get from Version Control** and clone the https://github.com/open-osrs/plugins repository. Take note of where it is downloaded to.
 
 Wait for IntelliJ to finish importing, indexing, updating dependencies, etc (see status in the bottom right).
