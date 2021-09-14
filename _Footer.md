@@ -1,1 +1,1 @@
-Please join our [Discord](https://discord.gg/HN5gf3m) if you notice anything wrong or would like to discuss an addition to the wiki.
+Please join our [Discord](https://discord.gg/Q7wFtCe) if you notice anything wrong or would like to discuss an addition to the wiki.
