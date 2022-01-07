@@ -90,9 +90,9 @@ Locate _Gradle_ on right-side of the screen until you open something like this:
 
 ![project-gradle-view](https://i.imgur.com/peE1DTV.png)
 
-Navigate to **Tasks > build > build**, right-click and select `Create runelite [build]`:
+Navigate to **Tasks > build > build**, right-click and select `Modify run configuration`:
 
-![create-gradle-build](https://i.imgur.com/Ad5r6Le.png)
+![create-gradle-build](https://i.imgur.com/mUkn7dF.png)
 
 A window like this should pop-up.
 
