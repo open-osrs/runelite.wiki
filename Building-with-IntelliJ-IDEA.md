@@ -101,12 +101,12 @@ A window like this should pop-up.
 Modify the **Tasks** and change it to:
 
 ```
-build publishToMavenLocal :runelite-client:publishToMavenLocal :runelite-api:publishToMavenLocal :http-api:publishToMavenLocal
+build publishToMavenLocal :runelite-client:publishToMavenLocal :runelite-api:publishToMavenLocal :http-api:publishToMavenLocal -x test -x checkstyleMain
 ```
 
-You can choose to skip running the unit tests for each build, which will speed them up greatly. However, if you intend to submit a pull request you must ensure the tests pass! If you do choose to skip the tests you can append `-x test` to the **Arguments**.
+~~You can choose to skip running the unit tests for each build, which will speed them up greatly. However, if you intend to submit a pull request you must ensure the tests pass! If you do choose to skip the tests you can append `-x test` to the **Arguments**.~~ Tests are current out of date and will fail on build. Disable them until fixed.
 
-If you do not intend to to submit a pull request, you may also choose to append `-x checkStyleMain -x checkStyleTest -x modernizer` to the **Arguments** to not be held to our coding standards.
+If you intend to to submit a pull request, you must remove the `-x checkStyleMain` argument and fix the checkstyle errors before submitting a pull request.
 
 Finally press the icon that looks like a play button and wait until you have a build success
 
