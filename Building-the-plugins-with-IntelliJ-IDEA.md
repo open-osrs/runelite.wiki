@@ -55,7 +55,7 @@ There are several options to actually play using the plugins you just built.
 
 ### Manual copy
 
-The most simple option is to manually copy the plugin files from the `plugins/release` folder into your `$HOME/.runelite/externalmanager` folder.
+The most simple option is to manually copy the plugin files from the `plugins/release` folder into your `$HOME/.openosrs/plugins` folder.
 
 ### Automatic copy
 
